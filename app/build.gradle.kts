@@ -22,7 +22,6 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
-
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         val localProperties = Properties()
@@ -30,7 +29,6 @@ android {
         if (localPropertiesFile.exists()) {
             localProperties.load(localPropertiesFile.inputStream())
         }
-
         buildConfigField("String", "BASE_URL", "\"${localProperties.getProperty("BASE_URL", "")}\"")
     }
 
@@ -45,16 +43,19 @@ android {
             )
         }
     }
+
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
+
     kotlin {
         compilerOptions {
-            jvmTarget = JvmTarget.JVM_11
+            jvmTarget = JvmTarget.JVM_17
             freeCompilerArgs = listOf("-Xcontext-parameters")
         }
     }
+
     buildFeatures {
         buildConfig = true
         compose = true
@@ -67,37 +68,27 @@ dependencies {
     implementation(libs.androidx.camera.camera2)
     implementation(libs.androidx.camera.lifecycle)
     implementation(libs.androidx.camera.view)
-
     // Room Database
     implementation(libs.androidx.room.runtime)
     ksp(libs.room.compiler)
     implementation(libs.androidx.room.ktx)
-
     // Status Bar
     implementation(libs.accompanist.systemuicontroller)
-
     //Datastore
     implementation(libs.androidx.datastore.preferences)
-
     // Lottie animations
     implementation(libs.lottie.compose)
-
     // Google maps
     implementation(libs.play.services.location)
-
     // Image Cropping
     implementation(libs.ucrop)
-
     // Media player
     implementation(libs.androidx.media3.exoplayer)
     implementation(libs.androidx.media3.ui)
-
     // Gson
     implementation(libs.gson)
-
     // Material Icons
     implementation(libs.androidx.material.icons.extended)
-
     // Baseline profile
     implementation(libs.androidx.profileinstaller)
     "baselineProfile"(project(":baselineprofile"))
@@ -106,46 +97,23 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.ui.test.junit4)
     androidTestImplementation(libs.androidx.benchmark.macro.junit4)
-
     // Async Image
     implementation(libs.coil.compose)
-
     // Firebase libs
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth.ktx)
     implementation(libs.firebase.firestore.ktx)
     implementation(libs.firebase.storage.ktx)
     implementation(libs.firebase.messaging.ktx)
-
     // Navigation lib
     implementation(libs.androidx.navigation.compose)
     implementation(libs.hilt.lifecycle.viewmodel.compose)
-
     //Retrofit API
     implementation(libs.retrofit)
     implementation(libs.converter.gson)
-
     // Dependency Injection
     implementation(libs.hilt.android)
     implementation(libs.androidx.hilt.navigation.compose)
     ksp(libs.hilt.android.compiler)
-
     implementation(libs.material3)
-
     implementation(libs.kotlinx.serialization.json)
-
-    implementation(libs.androidx.animation.core)
-    implementation(libs.androidx.animation)
-
-    // Default libs
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
-    implementation(libs.androidx.activity.compose)
-    implementation(platform(libs.androidx.compose.bom))
-    implementation(libs.androidx.ui)
-    implementation(libs.androidx.ui.graphics)
-    implementation(libs.androidx.ui.tooling.preview)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    debugImplementation(libs.androidx.ui.tooling)
-    debugImplementation(libs.androidx.ui.test.manifest)
-}
