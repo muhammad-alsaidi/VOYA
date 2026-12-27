@@ -25,6 +25,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "FlashSend"
+rootProject.name = "VOYA"
 include(":app")
 include(":baselineprofile")
