@@ -91,7 +91,7 @@ dependencies {
     implementation(libs.androidx.material.icons.extended)
     // Baseline profile
     implementation(libs.androidx.profileinstaller)
-    "baselineProfile"(project(":baselineprofile"))
+    baselineProfile(project(":baselineprofile"))
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
@@ -117,3 +117,4 @@ dependencies {
     ksp(libs.hilt.android.compiler)
     implementation(libs.material3)
     implementation(libs.kotlinx.serialization.json)
+    } 
