@@ -13,11 +13,11 @@ plugins {
 }
 
 android {
-    namespace = "com.aubynsamuel.flashsend"
+    namespace = "com.wio13.voya"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.aubynsamuel.flashsend"
+        applicationId = "com.wio13.voya"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
