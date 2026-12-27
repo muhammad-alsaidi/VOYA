@@ -2,8 +2,8 @@
    <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png" alt="Flash Send Logo"
     width="128">
 
-# Flash Send
-A modern Android chat application that enables real-time messaging with a clean, intuitive interface.
+# VOYA - فويا
+تطبيق دردشة عراقي سريع وحديث، يخليك تراسل اصدقائك بسهولة، صور، صوت، وموقع، بواجهة نظيفة وسهلة.
 
 </div>
 
