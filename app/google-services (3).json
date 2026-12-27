@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "76368900432",
+    "project_id": "week-app-f8924",
+    "storage_bucket": "week-app-f8924.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76368900432:android:c38390f17e773c99b7fc55",
+        "android_client_info": {
+          "package_name": "com.week.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl9gP4nIzo8PyIhHmE1byvsERSeg6Ap54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76368900432:android:8508fa341ad57f16b7fc55",
+        "android_client_info": {
+          "package_name": "com.wio13.voya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl9gP4nIzo8PyIhHmE1byvsERSeg6Ap54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
